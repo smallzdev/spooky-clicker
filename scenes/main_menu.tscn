@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://bccnvfdtwgu3l"]
+
+[ext_resource type="FontFile" uid="uid://d0j364bh3bksy" path="res://assets/font/Petit_Formal_Script/PetitFormalScript-Regular.ttf" id="1_l6cm7"]
+
+[sub_resource type="Gradient" id="Gradient_rhts7"]
+colors = PackedColorArray(0, 0, 0, 1, 0.7162962, 0.7162962, 0.7162962, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_l6cm7"]
+gradient = SubResource("Gradient_rhts7")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j3pc0"]
+bg_color = Color(0.009981427, 0.00072863186, 0.005742088, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+border_color = Color(0.50928617, 0.5092862, 0.50928587, 1)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[node name="Node2D" type="Node2D" unique_id=978174712]
+
+[node name="backgroundTextureRect" type="TextureRect" parent="." unique_id=1628732237]
+offset_right = 1156.0
+offset_bottom = 642.0
+texture = SubResource("GradientTexture2D_l6cm7")
+
+[node name="titleLabel" type="Label" parent="." unique_id=1092243589]
+offset_left = 4.0
+offset_top = 29.0
+offset_right = 1155.0
+offset_bottom = 107.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 62
+text = "Spooky Clicker :0"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=222403025]
+offset_left = 412.0
+offset_top = 170.0
+offset_right = 755.0
+offset_bottom = 260.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxFlat_j3pc0")
+text = "Play"
+
+[node name="Button2" type="Button" parent="." unique_id=128252797]
+offset_left = 413.0
+offset_top = 281.0
+offset_right = 756.0
+offset_bottom = 371.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxFlat_j3pc0")
+text = "Coming soon"
+
+[node name="Button3" type="Button" parent="." unique_id=1050594684]
+offset_left = 413.0
+offset_top = 388.0
+offset_right = 756.0
+offset_bottom = 478.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxFlat_j3pc0")
+text = "Credits"

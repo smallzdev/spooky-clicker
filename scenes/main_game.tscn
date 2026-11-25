@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://lglv1hr2kdss"]
+
+[ext_resource type="FontFile" uid="uid://d0j364bh3bksy" path="res://assets/font/Petit_Formal_Script/PetitFormalScript-Regular.ttf" id="1_s3esy"]
+
+[sub_resource type="Gradient" id="Gradient_r18jl"]
+colors = PackedColorArray(0, 0, 0, 1, 0.7162962, 0.7162962, 0.7162962, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_72e8q"]
+gradient = SubResource("Gradient_r18jl")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_stm8k"]
+
+[node name="Node2D" type="Node2D" unique_id=1682480170]
+
+[node name="backgroundTextureRect" type="TextureRect" parent="." unique_id=2134354631]
+offset_right = 1156.0
+offset_bottom = 642.0
+texture = SubResource("GradientTexture2D_72e8q")
+
+[node name="titleLabel" type="Label" parent="." unique_id=1157631872]
+offset_left = 4.0
+offset_top = 29.0
+offset_right = 1155.0
+offset_bottom = 107.0
+theme_override_fonts/font = ExtResource("1_s3esy")
+theme_override_font_sizes/font_size = 62
+text = "Ghost"
+horizontal_alignment = 1
+
+[node name="SpookScrollBar" type="VScrollBar" parent="." unique_id=97492911]
+offset_left = -1.0
+offset_right = 279.0
+offset_bottom = 642.0
+
+[node name="UpgradeScrollBar" type="VScrollBar" parent="." unique_id=1862851235]
+offset_left = 876.0
+offset_right = 1156.0
+offset_bottom = 642.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=700633920]
+sprite_frames = SubResource("SpriteFrames_stm8k")

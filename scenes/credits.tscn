@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://gl8f1qxalhat"]
+
+[ext_resource type="FontFile" uid="uid://d0j364bh3bksy" path="res://assets/font/Petit_Formal_Script/PetitFormalScript-Regular.ttf" id="1_r18jl"]
+
+[sub_resource type="Gradient" id="Gradient_r18jl"]
+colors = PackedColorArray(0, 0, 0, 1, 0.7162962, 0.7162962, 0.7162962, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_e4ad4"]
+gradient = SubResource("Gradient_r18jl")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r18jl"]
+bg_color = Color(0.009981427, 0.00072863186, 0.005742088, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+border_color = Color(0.50928617, 0.5092862, 0.50928587, 1)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[node name="Node2D" type="Node2D" unique_id=354678393]
+
+[node name="backgroundTextureRect" type="TextureRect" parent="." unique_id=1454529653]
+offset_right = 1156.0
+offset_bottom = 642.0
+texture = SubResource("GradientTexture2D_e4ad4")
+
+[node name="titleLabel" type="Label" parent="." unique_id=213419973]
+offset_left = 4.0
+offset_top = 29.0
+offset_right = 1155.0
+offset_bottom = 107.0
+theme_override_fonts/font = ExtResource("1_r18jl")
+theme_override_font_sizes/font_size = 62
+text = "Credits"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=763496423]
+offset_left = 10.0
+offset_top = 134.0
+offset_right = 1205.0
+offset_bottom = 301.0
+theme_override_fonts/font = ExtResource("1_r18jl")
+theme_override_font_sizes/font_size = 24
+text = "Designed and made by @smallzdev (github).
+
+The font being used is called 'Petit Formal Script'. To view the licence please click the 'font
+ licence' button bellow. To check out my github, select 'Github'. For my portfolio select 
+ 'Portfolio'."
+
+[node name="Button" type="Button" parent="." unique_id=676338430]
+offset_left = 196.0
+offset_top = 390.0
+offset_right = 539.0
+offset_bottom = 480.0
+theme_override_fonts/font = ExtResource("1_r18jl")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxFlat_r18jl")
+text = "Font Licence"
+
+[node name="Button3" type="Button" parent="." unique_id=1326432327]
+offset_left = 615.0
+offset_top = 390.0
+offset_right = 958.0
+offset_bottom = 480.0
+theme_override_fonts/font = ExtResource("1_r18jl")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxFlat_r18jl")
+text = "Github"
+
+[node name="Button4" type="Button" parent="." unique_id=1656434221]
+offset_left = 444.0
+offset_top = 497.0
+offset_right = 787.0
+offset_bottom = 587.0
+theme_override_fonts/font = ExtResource("1_r18jl")
+theme_override_font_sizes/font_size = 46
+theme_override_styles/normal = SubResource("StyleBoxFlat_r18jl")
+text = "Portfolio"
