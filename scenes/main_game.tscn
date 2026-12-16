@@ -217,7 +217,94 @@ offset_right = 1153.0
 offset_bottom = 645.0
 texture = SubResource("GradientTexture2D_72e8q")
 
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1310716657]
+offset_left = 1.0
+offset_top = 5.0
+offset_right = 260.0
+offset_bottom = 651.0
+
+[node name="SpookScrollBar" type="VBoxContainer" parent="ScrollContainer" unique_id=410115114]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ScrollContainer/SpookScrollBar" unique_id=1030590949]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_s3esy")
+theme_override_font_sizes/font_size = 30
+text = "Spooks"
+
+[node name="Control4" type="Control" parent="ScrollContainer/SpookScrollBar" unique_id=61958125]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="ghostSprite" type="AnimatedSprite2D" parent="ScrollContainer/SpookScrollBar/Control4" unique_id=141070883]
+texture_filter = 1
+position = Vector2(140, -144)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_udkci")
+
+[node name="ghostButton" type="Button" parent="ScrollContainer/SpookScrollBar" unique_id=1608616934]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "Equipped"
+script = ExtResource("5_70vka")
+
+[node name="Control3" type="Control" parent="ScrollContainer/SpookScrollBar" unique_id=1030949960]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="pumpkinSprite" type="AnimatedSprite2D" parent="ScrollContainer/SpookScrollBar/Control3" unique_id=1829993771]
+texture_filter = 1
+position = Vector2(116, 52)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_wdxbp")
+
+[node name="pumpkinButton" type="Button" parent="ScrollContainer/SpookScrollBar" unique_id=1766944588]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "500"
+script = ExtResource("5_70vka")
+
+[node name="spiderButton" type="Button" parent="ScrollContainer/SpookScrollBar" unique_id=719718417]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "5K"
+script = ExtResource("5_70vka")
+
+[node name="Control2" type="Control" parent="ScrollContainer/SpookScrollBar" unique_id=888348258]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="spiderSprite" type="AnimatedSprite2D" parent="ScrollContainer/SpookScrollBar/Control2" unique_id=2038073031]
+texture_filter = 1
+position = Vector2(119, 47)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_x3ega")
+
+[node name="backButton4" type="Button" parent="ScrollContainer/SpookScrollBar" unique_id=1580416696]
+layout_mode = 2
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "n/a"
+script = ExtResource("5_70vka")
+
+[node name="Control5" type="Control" parent="ScrollContainer/SpookScrollBar" unique_id=156281352]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="ScrollContainer/SpookScrollBar/Control5" unique_id=1076209277]
+texture_filter = 1
+position = Vector2(140, 351)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_udkci")
+
 [node name="spookName" type="Label" parent="." unique_id=1157631872]
+unique_name_in_owner = true
 offset_left = 4.0
 offset_top = 6.0
 offset_right = 1155.0
@@ -227,104 +314,31 @@ theme_override_font_sizes/font_size = 62
 text = "Ghost"
 horizontal_alignment = 1
 
-[node name="SpookScrollBar" type="HScrollBar" parent="." unique_id=818126860]
-offset_left = -1.0
-offset_right = 279.0
-offset_bottom = 642.0
+[node name="Control" type="Control" parent="." unique_id=1617245581]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
-[node name="Label" type="Label" parent="SpookScrollBar" unique_id=1030590949]
+[node name="ScrollContainer2" type="ScrollContainer" parent="Control" unique_id=205955283]
 layout_mode = 0
-offset_left = 77.0
-offset_top = 8.0
-offset_right = 188.0
-offset_bottom = 50.0
-theme_override_fonts/font = ExtResource("1_s3esy")
-theme_override_font_sizes/font_size = 30
-text = "Spooks"
+offset_left = 866.0
+offset_top = 2.0
+offset_right = 1149.0
+offset_bottom = 643.0
+horizontal_scroll_mode = 0
 
-[node name="ghostSprite" type="AnimatedSprite2D" parent="SpookScrollBar" unique_id=141070883]
-texture_filter = 1
-position = Vector2(140, 118)
-scale = Vector2(4, 4)
-sprite_frames = SubResource("SpriteFrames_udkci")
+[node name="UpgradeScrollBar" type="VScrollBar" parent="Control/ScrollContainer2" unique_id=924672641]
+layout_mode = 2
+size_flags_horizontal = 3
 
-[node name="ghostButton" type="Button" parent="SpookScrollBar" unique_id=1608616934]
-unique_name_in_owner = true
-layout_mode = 0
-offset_left = 70.0
-offset_top = 167.0
-offset_right = 212.0
-offset_bottom = 216.0
-theme = ExtResource("6_wi4c7")
-theme_override_font_sizes/font_size = 28
-text = "Equipped"
-script = ExtResource("5_70vka")
-
-[node name="pumpkinSprite" type="AnimatedSprite2D" parent="SpookScrollBar" unique_id=1829993771]
-texture_filter = 1
-position = Vector2(140, 278)
-scale = Vector2(4, 4)
-sprite_frames = SubResource("SpriteFrames_wdxbp")
-
-[node name="pumpkinButton" type="Button" parent="SpookScrollBar" unique_id=1766944588]
-unique_name_in_owner = true
-layout_mode = 0
-offset_left = 70.0
-offset_top = 327.0
-offset_right = 212.0
-offset_bottom = 376.0
-theme = ExtResource("6_wi4c7")
-theme_override_font_sizes/font_size = 28
-text = "500"
-script = ExtResource("5_70vka")
-
-[node name="spiderSprite" type="AnimatedSprite2D" parent="SpookScrollBar" unique_id=2038073031]
-texture_filter = 1
-position = Vector2(140, 439)
-scale = Vector2(4, 4)
-sprite_frames = SubResource("SpriteFrames_x3ega")
-
-[node name="spiderButton" type="Button" parent="SpookScrollBar" unique_id=719718417]
-unique_name_in_owner = true
-layout_mode = 0
-offset_left = 70.0
-offset_top = 488.0
-offset_right = 212.0
-offset_bottom = 537.0
-theme = ExtResource("6_wi4c7")
-theme_override_font_sizes/font_size = 28
-text = "1K"
-script = ExtResource("5_70vka")
-
-[node name="Sprite2D4" type="AnimatedSprite2D" parent="SpookScrollBar" unique_id=1076209277]
-texture_filter = 1
-position = Vector2(140, 601)
-scale = Vector2(4, 4)
-sprite_frames = SubResource("SpriteFrames_udkci")
-
-[node name="backButton4" type="Button" parent="SpookScrollBar" unique_id=1580416696]
-layout_mode = 0
-offset_left = 70.0
-offset_top = 650.0
-offset_right = 212.0
-offset_bottom = 699.0
-theme = ExtResource("6_wi4c7")
-theme_override_font_sizes/font_size = 28
-text = "n/a"
-script = ExtResource("5_70vka")
-
-[node name="UpgradeScrollBar" type="HScrollBar" parent="." unique_id=540260572]
-offset_left = 876.0
-offset_right = 1156.0
-offset_bottom = 642.0
-
-[node name="2ClicksIcon" type="AnimatedSprite2D" parent="UpgradeScrollBar" unique_id=70601398]
+[node name="2ClicksIcon" type="AnimatedSprite2D" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=70601398]
 texture_filter = 1
 position = Vector2(146, 118)
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_udkci")
 
-[node name="2ClicksButton" type="Button" parent="UpgradeScrollBar" unique_id=921957672]
+[node name="2ClicksButton" type="Button" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=921957672]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 76.0
@@ -336,13 +350,13 @@ theme_override_font_sizes/font_size = 28
 text = "150"
 script = ExtResource("5_70vka")
 
-[node name="4ClicksIcon" type="AnimatedSprite2D" parent="UpgradeScrollBar" unique_id=2088161201]
+[node name="4ClicksIcon" type="AnimatedSprite2D" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=2088161201]
 texture_filter = 1
 position = Vector2(146, 278)
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_udkci")
 
-[node name="4ClicksButton" type="Button" parent="UpgradeScrollBar" unique_id=755430662]
+[node name="4ClicksButton" type="Button" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=755430662]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 76.0
@@ -354,13 +368,13 @@ theme_override_font_sizes/font_size = 28
 text = "350"
 script = ExtResource("5_70vka")
 
-[node name="Sprite2D7" type="AnimatedSprite2D" parent="UpgradeScrollBar" unique_id=749259169]
+[node name="Sprite2D7" type="AnimatedSprite2D" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=749259169]
 texture_filter = 1
 position = Vector2(146, 439)
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_udkci")
 
-[node name="backButton7" type="Button" parent="UpgradeScrollBar" unique_id=1802969171]
+[node name="backButton7" type="Button" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=1802969171]
 layout_mode = 0
 offset_left = 76.0
 offset_top = 488.0
@@ -368,16 +382,16 @@ offset_right = 218.0
 offset_bottom = 537.0
 theme = ExtResource("6_wi4c7")
 theme_override_font_sizes/font_size = 28
-text = "Equipped"
+text = "600"
 script = ExtResource("5_70vka")
 
-[node name="Sprite2D8" type="AnimatedSprite2D" parent="UpgradeScrollBar" unique_id=1758040178]
+[node name="Sprite2D8" type="AnimatedSprite2D" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=1758040178]
 texture_filter = 1
 position = Vector2(146, 601)
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_udkci")
 
-[node name="backButton8" type="Button" parent="UpgradeScrollBar" unique_id=32975519]
+[node name="backButton8" type="Button" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=32975519]
 layout_mode = 0
 offset_left = 76.0
 offset_top = 650.0
@@ -385,10 +399,10 @@ offset_right = 218.0
 offset_bottom = 699.0
 theme = ExtResource("6_wi4c7")
 theme_override_font_sizes/font_size = 28
-text = "Equipped"
+text = "750"
 script = ExtResource("5_70vka")
 
-[node name="Label" type="Label" parent="UpgradeScrollBar" unique_id=513713284]
+[node name="Label" type="Label" parent="Control/ScrollContainer2/UpgradeScrollBar" unique_id=513713284]
 layout_mode = 0
 offset_left = 76.0
 offset_top = 8.0
@@ -398,9 +412,13 @@ theme_override_fonts/font = ExtResource("1_s3esy")
 theme_override_font_sizes/font_size = 30
 text = "Upgrades"
 
+[node name="Panel" type="Panel" parent="Control/ScrollContainer2" unique_id=945867889]
+layout_mode = 2
+
 [node name="spookArea2D" type="Area2D" parent="." unique_id=1008412522]
 
 [node name="spookSprite" type="AnimatedSprite2D" parent="spookArea2D" unique_id=700633920]
+unique_name_in_owner = true
 texture_filter = 1
 position = Vector2(593.00006, 324.00003)
 scale = Vector2(14, 14)
@@ -413,12 +431,12 @@ scale = Vector2(13.999995, 13.999995)
 shape = SubResource("RectangleShape2D_stm8k")
 
 [node name="backButton" type="Button" parent="." unique_id=1409480224]
-offset_left = 293.0
-offset_top = 531.0
-offset_right = 451.0
-offset_bottom = 601.0
+offset_left = 331.0
+offset_top = 543.0
+offset_right = 448.0
+offset_bottom = 596.0
 theme = ExtResource("6_wi4c7")
-theme_override_font_sizes/font_size = 31
+theme_override_font_sizes/font_size = 23
 text = "Menu"
 script = ExtResource("7_70vka")
 
@@ -440,10 +458,15 @@ theme_override_font_sizes/font_size = 32
 text = "Clicks: 0"
 horizontal_alignment = 1
 
-[connection signal="pressed" from="SpookScrollBar/ghostButton" to="SpookScrollBar/ghostButton" method="_on_ghost_button_pressed"]
-[connection signal="pressed" from="SpookScrollBar/pumpkinButton" to="SpookScrollBar/pumpkinButton" method="_on_pumpkin_button_pressed"]
-[connection signal="pressed" from="SpookScrollBar/spiderButton" to="SpookScrollBar/spiderButton" method="_on_spider_button_pressed"]
-[connection signal="pressed" from="UpgradeScrollBar/2ClicksButton" to="UpgradeScrollBar/2ClicksButton" method="_on_Twoclicks_button_pressed"]
-[connection signal="pressed" from="UpgradeScrollBar/4ClicksButton" to="UpgradeScrollBar/4ClicksButton" method="_on_Fourclicks_button_pressed"]
+[node name="ghostClickTimer" type="Timer" parent="." unique_id=826079652]
+autostart = true
+
+[connection signal="pressed" from="ScrollContainer/SpookScrollBar/ghostButton" to="ScrollContainer/SpookScrollBar/ghostButton" method="_on_ghost_button_pressed"]
+[connection signal="pressed" from="ScrollContainer/SpookScrollBar/pumpkinButton" to="ScrollContainer/SpookScrollBar/pumpkinButton" method="_on_pumpkin_button_pressed"]
+[connection signal="pressed" from="ScrollContainer/SpookScrollBar/spiderButton" to="ScrollContainer/SpookScrollBar/spiderButton" method="_on_spider_button_pressed"]
+[connection signal="pressed" from="Control/ScrollContainer2/UpgradeScrollBar/2ClicksButton" to="Control/ScrollContainer2/UpgradeScrollBar/2ClicksButton" method="_on_Twoclicks_button_pressed"]
+[connection signal="pressed" from="Control/ScrollContainer2/UpgradeScrollBar/4ClicksButton" to="Control/ScrollContainer2/UpgradeScrollBar/4ClicksButton" method="_on_Fourclicks_button_pressed"]
+[connection signal="input_event" from="spookArea2D" to="." method="_on_spook_area_2d_input_event"]
 [connection signal="pressed" from="backButton" to="backButton" method="_on_backbutton_pressed"]
 [connection signal="pressed" from="clickMeButton" to="." method="_on_click_me_button_pressed"]
+[connection signal="timeout" from="ghostClickTimer" to="." method="_on_ghost_click_timer_timeout"]

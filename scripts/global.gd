@@ -6,3 +6,4 @@ var ownedSpooks = [0]
 
 var clicks = 0
 var clickIncrease = 1
+var ghostClicks = 0

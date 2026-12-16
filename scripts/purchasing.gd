@@ -1,12 +1,11 @@
 extends Button
 
-@onready var clickCounter = $"../../clickCounter"
-
+@onready var clickCounter = %spookName
 # All da button variables
 
 # Spooks
-@onready var spookName = $"../../spookName"
-@onready var spookSprite = $"../../spookArea2D/spookSprite"
+@onready var spookName = %spookName
+@onready var spookSprite = %spookSprite
 
 @onready var ghostButton = %ghostButton
 @onready var pumpkinButton = %pumpkinButton
@@ -89,6 +88,7 @@ func _on_pumpkin_button_pressed() -> void:
 	if not Global.ownedSpooks.has(1) and Global.clicks >= 500:
 		Global.clicks -= 500
 		Global.ownedSpooks.append(1)
+		Global.spook = 1
 		updateSpooksGUIAppearance()
 		updateClicks()
 
@@ -96,6 +96,7 @@ func _on_spider_button_pressed() -> void:
 	if not Global.ownedSpooks.has(2) and Global.clicks >= 1000:
 		Global.clicks -= 1000
 		Global.ownedSpooks.append(2)
+		Global.spook = 2
 		updateSpooksGUIAppearance()
 		updateClicks()
 	
