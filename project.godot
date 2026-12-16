@@ -11,7 +11,12 @@ config_version=5
 [application]
 
 config/name="Spooky Clicker"
+run/main_scene="uid://bccnvfdtwgu3l"
 config/features=PackedStringArray("4.7", "Mobile")
+
+[autoload]
+
+Global="*uid://dt2jj8wen0bvf"
 
 [display]
 

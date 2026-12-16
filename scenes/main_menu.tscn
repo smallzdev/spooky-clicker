@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://bccnvfdtwgu3l"]
 
 [ext_resource type="FontFile" uid="uid://d0j364bh3bksy" path="res://assets/font/Petit_Formal_Script/PetitFormalScript-Regular.ttf" id="1_l6cm7"]
+[ext_resource type="Theme" uid="uid://nsx1dc77opkw" path="res://assets/other/default.tres" id="2_ekxnf"]
+[ext_resource type="Script" uid="uid://dhb322ymn1m28" path="res://scripts/main_menu_buttons.gd" id="3_bqqt6"]
 
 [sub_resource type="Gradient" id="Gradient_rhts7"]
 colors = PackedColorArray(0, 0, 0, 1, 0.7162962, 0.7162962, 0.7162962, 1)
@@ -42,27 +44,34 @@ offset_left = 412.0
 offset_top = 170.0
 offset_right = 755.0
 offset_bottom = 260.0
+theme = ExtResource("2_ekxnf")
 theme_override_fonts/font = ExtResource("1_l6cm7")
 theme_override_font_sizes/font_size = 46
 theme_override_styles/normal = SubResource("StyleBoxFlat_j3pc0")
 text = "Play"
+script = ExtResource("3_bqqt6")
 
 [node name="tutorialButton" type="Button" parent="." unique_id=128252797]
 offset_left = 413.0
 offset_top = 281.0
 offset_right = 756.0
 offset_bottom = 371.0
-theme_override_fonts/font = ExtResource("1_l6cm7")
-theme_override_font_sizes/font_size = 46
-theme_override_styles/normal = SubResource("StyleBoxFlat_j3pc0")
+theme = ExtResource("2_ekxnf")
 text = "Tutorial"
+script = ExtResource("3_bqqt6")
 
 [node name="creditsButton" type="Button" parent="." unique_id=1050594684]
 offset_left = 413.0
 offset_top = 389.0
 offset_right = 756.0
 offset_bottom = 479.0
+theme = ExtResource("2_ekxnf")
 theme_override_fonts/font = ExtResource("1_l6cm7")
 theme_override_font_sizes/font_size = 46
 theme_override_styles/normal = SubResource("StyleBoxFlat_j3pc0")
 text = "Credits"
+script = ExtResource("3_bqqt6")
+
+[connection signal="pressed" from="playButton" to="playButton" method="_on_playbutton_pressed"]
+[connection signal="pressed" from="tutorialButton" to="tutorialButton" method="_on_tutorial_button_pressed"]
+[connection signal="pressed" from="creditsButton" to="creditsButton" method="_on_credits_button_pressed"]

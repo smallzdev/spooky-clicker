@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://gl8f1qxalhat"]
 
 [ext_resource type="FontFile" uid="uid://d0j364bh3bksy" path="res://assets/font/Petit_Formal_Script/PetitFormalScript-Regular.ttf" id="1_r18jl"]
+[ext_resource type="Theme" uid="uid://nsx1dc77opkw" path="res://assets/other/default.tres" id="2_ccovl"]
 [ext_resource type="Script" uid="uid://cxqk2s3aeu0h7" path="res://scripts/credits_buttons.gd" id="2_gryuy"]
+[ext_resource type="Script" uid="uid://wivtjxijv3a7" path="res://scripts/back_button.gd" id="4_1bamb"]
 
 [sub_resource type="Gradient" id="Gradient_r18jl"]
 colors = PackedColorArray(0, 0, 0, 1, 0.7162962, 0.7162962, 0.7162962, 1)
@@ -56,6 +58,7 @@ offset_left = 196.0
 offset_top = 390.0
 offset_right = 539.0
 offset_bottom = 480.0
+theme = ExtResource("2_ccovl")
 theme_override_fonts/font = ExtResource("1_r18jl")
 theme_override_font_sizes/font_size = 46
 theme_override_styles/normal = SubResource("StyleBoxFlat_r18jl")
@@ -67,6 +70,7 @@ offset_left = 615.0
 offset_top = 390.0
 offset_right = 958.0
 offset_bottom = 480.0
+theme = ExtResource("2_ccovl")
 theme_override_fonts/font = ExtResource("1_r18jl")
 theme_override_font_sizes/font_size = 46
 theme_override_styles/normal = SubResource("StyleBoxFlat_r18jl")
@@ -78,12 +82,24 @@ offset_left = 444.0
 offset_top = 497.0
 offset_right = 787.0
 offset_bottom = 587.0
+theme = ExtResource("2_ccovl")
 theme_override_fonts/font = ExtResource("1_r18jl")
 theme_override_font_sizes/font_size = 46
 theme_override_styles/normal = SubResource("StyleBoxFlat_r18jl")
 text = "Portfolio"
 script = ExtResource("2_gryuy")
 
+[node name="backButton" type="Button" parent="." unique_id=1922305291]
+offset_left = 30.0
+offset_top = 10.0
+offset_right = 150.0
+offset_bottom = 59.0
+theme = ExtResource("2_ccovl")
+theme_override_font_sizes/font_size = 28
+text = "Back"
+script = ExtResource("4_1bamb")
+
 [connection signal="pressed" from="fontButton" to="fontButton" method="_on_font_button_pressed"]
 [connection signal="pressed" from="githubButton" to="githubButton" method="_on_github_button_pressed"]
 [connection signal="pressed" from="portfolioButton" to="portfolioButton" method="_on_portfolio_button_pressed"]
+[connection signal="pressed" from="backButton" to="backButton" method="_on_backbutton_pressed"]

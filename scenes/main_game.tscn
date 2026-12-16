@@ -1,6 +1,13 @@
 [gd_scene format=3 uid="uid://lglv1hr2kdss"]
 
+[ext_resource type="Script" uid="uid://bj8w5wg2k5b8k" path="res://scripts/main_game.gd" id="1_ipu61"]
 [ext_resource type="FontFile" uid="uid://d0j364bh3bksy" path="res://assets/font/Petit_Formal_Script/PetitFormalScript-Regular.ttf" id="1_s3esy"]
+[ext_resource type="Texture2D" uid="uid://etudntuls7qq" path="res://assets/spooks/Ghost.png" id="2_d2op2"]
+[ext_resource type="Texture2D" uid="uid://bmnxwn6rlrh3p" path="res://assets/spooks/pumpin.png" id="3_0rdsr"]
+[ext_resource type="Texture2D" uid="uid://c8qk7jhgmjfld" path="res://assets/spooks/spider.png" id="4_0rdsr"]
+[ext_resource type="Script" uid="uid://den43gdk56eag" path="res://scripts/purchasing.gd" id="5_70vka"]
+[ext_resource type="Theme" uid="uid://nsx1dc77opkw" path="res://assets/other/default.tres" id="6_wi4c7"]
+[ext_resource type="Script" uid="uid://wivtjxijv3a7" path="res://scripts/back_button.gd" id="7_70vka"]
 
 [sub_resource type="Gradient" id="Gradient_r18jl"]
 colors = PackedColorArray(0, 0, 0, 1, 0.7162962, 0.7162962, 0.7162962, 1)
@@ -8,34 +15,435 @@ colors = PackedColorArray(0, 0, 0, 1, 0.7162962, 0.7162962, 0.7162962, 1)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_72e8q"]
 gradient = SubResource("Gradient_r18jl")
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_6de02"]
+atlas = ExtResource("2_d2op2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_udkci"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6de02")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cybgu"]
+atlas = ExtResource("3_0rdsr")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wdxbp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cybgu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_on6n6"]
+atlas = ExtResource("4_0rdsr")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x3ega"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_on6n6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ipu61"]
+atlas = ExtResource("2_d2op2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygxny"]
+atlas = ExtResource("2_d2op2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wi4c7"]
+atlas = ExtResource("2_d2op2")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_70vka"]
+atlas = ExtResource("2_d2op2")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2l77h"]
+atlas = ExtResource("2_d2op2")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqdth"]
+atlas = ExtResource("2_d2op2")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5cypo"]
+atlas = ExtResource("3_0rdsr")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o6v7o"]
+atlas = ExtResource("3_0rdsr")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wjob3"]
+atlas = ExtResource("3_0rdsr")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8xp80"]
+atlas = ExtResource("3_0rdsr")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sp04v"]
+atlas = ExtResource("3_0rdsr")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ihbck"]
+atlas = ExtResource("3_0rdsr")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vnsdt"]
+atlas = ExtResource("4_0rdsr")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ikqpi"]
+atlas = ExtResource("4_0rdsr")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5luka"]
+atlas = ExtResource("4_0rdsr")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yu8cv"]
+atlas = ExtResource("4_0rdsr")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ibnub"]
+atlas = ExtResource("4_0rdsr")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wboo"]
+atlas = ExtResource("4_0rdsr")
+region = Rect2(32, 64, 32, 32)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_stm8k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ipu61")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygxny")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wi4c7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_70vka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2l77h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nqdth")
+}],
+"loop": 1,
+"name": &"ghost",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5cypo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o6v7o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wjob3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8xp80")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sp04v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ihbck")
+}],
+"loop": 1,
+"name": &"pumpkin",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vnsdt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ikqpi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5luka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yu8cv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ibnub")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5wboo")
+}],
+"loop": 1,
+"name": &"spider",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_stm8k"]
+size = Vector2(27.857143, 26.214293)
 
 [node name="Node2D" type="Node2D" unique_id=1682480170]
+script = ExtResource("1_ipu61")
 
 [node name="backgroundTextureRect" type="TextureRect" parent="." unique_id=2134354631]
-offset_right = 1156.0
-offset_bottom = 642.0
+offset_left = -3.0
+offset_top = 3.0
+offset_right = 1153.0
+offset_bottom = 645.0
 texture = SubResource("GradientTexture2D_72e8q")
 
-[node name="titleLabel" type="Label" parent="." unique_id=1157631872]
+[node name="spookName" type="Label" parent="." unique_id=1157631872]
 offset_left = 4.0
-offset_top = 29.0
+offset_top = 6.0
 offset_right = 1155.0
-offset_bottom = 107.0
+offset_bottom = 84.0
 theme_override_fonts/font = ExtResource("1_s3esy")
 theme_override_font_sizes/font_size = 62
 text = "Ghost"
 horizontal_alignment = 1
 
-[node name="SpookScrollBar" type="VScrollBar" parent="." unique_id=97492911]
+[node name="SpookScrollBar" type="HScrollBar" parent="." unique_id=818126860]
 offset_left = -1.0
 offset_right = 279.0
 offset_bottom = 642.0
 
-[node name="UpgradeScrollBar" type="VScrollBar" parent="." unique_id=1862851235]
+[node name="Label" type="Label" parent="SpookScrollBar" unique_id=1030590949]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 8.0
+offset_right = 188.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("1_s3esy")
+theme_override_font_sizes/font_size = 30
+text = "Spooks"
+
+[node name="ghostSprite" type="AnimatedSprite2D" parent="SpookScrollBar" unique_id=141070883]
+texture_filter = 1
+position = Vector2(140, 118)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_udkci")
+
+[node name="ghostButton" type="Button" parent="SpookScrollBar" unique_id=1608616934]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 70.0
+offset_top = 167.0
+offset_right = 212.0
+offset_bottom = 216.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "Equipped"
+script = ExtResource("5_70vka")
+
+[node name="pumpkinSprite" type="AnimatedSprite2D" parent="SpookScrollBar" unique_id=1829993771]
+texture_filter = 1
+position = Vector2(140, 278)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_wdxbp")
+
+[node name="pumpkinButton" type="Button" parent="SpookScrollBar" unique_id=1766944588]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 70.0
+offset_top = 327.0
+offset_right = 212.0
+offset_bottom = 376.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "500"
+script = ExtResource("5_70vka")
+
+[node name="spiderSprite" type="AnimatedSprite2D" parent="SpookScrollBar" unique_id=2038073031]
+texture_filter = 1
+position = Vector2(140, 439)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_x3ega")
+
+[node name="spiderButton" type="Button" parent="SpookScrollBar" unique_id=719718417]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 70.0
+offset_top = 488.0
+offset_right = 212.0
+offset_bottom = 537.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "1K"
+script = ExtResource("5_70vka")
+
+[node name="Sprite2D4" type="AnimatedSprite2D" parent="SpookScrollBar" unique_id=1076209277]
+texture_filter = 1
+position = Vector2(140, 601)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_udkci")
+
+[node name="backButton4" type="Button" parent="SpookScrollBar" unique_id=1580416696]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 650.0
+offset_right = 212.0
+offset_bottom = 699.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "n/a"
+script = ExtResource("5_70vka")
+
+[node name="UpgradeScrollBar" type="HScrollBar" parent="." unique_id=540260572]
 offset_left = 876.0
 offset_right = 1156.0
 offset_bottom = 642.0
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=700633920]
+[node name="2ClicksIcon" type="AnimatedSprite2D" parent="UpgradeScrollBar" unique_id=70601398]
+texture_filter = 1
+position = Vector2(146, 118)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_udkci")
+
+[node name="2ClicksButton" type="Button" parent="UpgradeScrollBar" unique_id=921957672]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 76.0
+offset_top = 167.0
+offset_right = 218.0
+offset_bottom = 216.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "150"
+script = ExtResource("5_70vka")
+
+[node name="4ClicksIcon" type="AnimatedSprite2D" parent="UpgradeScrollBar" unique_id=2088161201]
+texture_filter = 1
+position = Vector2(146, 278)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_udkci")
+
+[node name="4ClicksButton" type="Button" parent="UpgradeScrollBar" unique_id=755430662]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 76.0
+offset_top = 327.0
+offset_right = 218.0
+offset_bottom = 376.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "350"
+script = ExtResource("5_70vka")
+
+[node name="Sprite2D7" type="AnimatedSprite2D" parent="UpgradeScrollBar" unique_id=749259169]
+texture_filter = 1
+position = Vector2(146, 439)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_udkci")
+
+[node name="backButton7" type="Button" parent="UpgradeScrollBar" unique_id=1802969171]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 488.0
+offset_right = 218.0
+offset_bottom = 537.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "Equipped"
+script = ExtResource("5_70vka")
+
+[node name="Sprite2D8" type="AnimatedSprite2D" parent="UpgradeScrollBar" unique_id=1758040178]
+texture_filter = 1
+position = Vector2(146, 601)
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_udkci")
+
+[node name="backButton8" type="Button" parent="UpgradeScrollBar" unique_id=32975519]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 650.0
+offset_right = 218.0
+offset_bottom = 699.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 28
+text = "Equipped"
+script = ExtResource("5_70vka")
+
+[node name="Label" type="Label" parent="UpgradeScrollBar" unique_id=513713284]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 8.0
+offset_right = 227.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("1_s3esy")
+theme_override_font_sizes/font_size = 30
+text = "Upgrades"
+
+[node name="spookArea2D" type="Area2D" parent="." unique_id=1008412522]
+
+[node name="spookSprite" type="AnimatedSprite2D" parent="spookArea2D" unique_id=700633920]
+texture_filter = 1
+position = Vector2(593.00006, 324.00003)
+scale = Vector2(14, 14)
 sprite_frames = SubResource("SpriteFrames_stm8k")
+animation = &"ghost"
+
+[node name="spookCollision" type="CollisionShape2D" parent="spookArea2D" unique_id=398177890]
+position = Vector2(593, 329.5)
+scale = Vector2(13.999995, 13.999995)
+shape = SubResource("RectangleShape2D_stm8k")
+
+[node name="backButton" type="Button" parent="." unique_id=1409480224]
+offset_left = 293.0
+offset_top = 531.0
+offset_right = 451.0
+offset_bottom = 601.0
+theme = ExtResource("6_wi4c7")
+theme_override_font_sizes/font_size = 31
+text = "Menu"
+script = ExtResource("7_70vka")
+
+[node name="clickMeButton" type="Button" parent="." unique_id=638904308]
+offset_left = 474.0
+offset_top = 531.0
+offset_right = 705.0
+offset_bottom = 601.0
+theme = ExtResource("6_wi4c7")
+text = "Click Me!"
+
+[node name="clickCounter" type="Label" parent="." unique_id=641881166]
+offset_left = 336.0
+offset_top = 86.0
+offset_right = 816.0
+offset_bottom = 127.0
+theme_override_fonts/font = ExtResource("1_s3esy")
+theme_override_font_sizes/font_size = 32
+text = "Clicks: 0"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="SpookScrollBar/ghostButton" to="SpookScrollBar/ghostButton" method="_on_ghost_button_pressed"]
+[connection signal="pressed" from="SpookScrollBar/pumpkinButton" to="SpookScrollBar/pumpkinButton" method="_on_pumpkin_button_pressed"]
+[connection signal="pressed" from="SpookScrollBar/spiderButton" to="SpookScrollBar/spiderButton" method="_on_spider_button_pressed"]
+[connection signal="pressed" from="UpgradeScrollBar/2ClicksButton" to="UpgradeScrollBar/2ClicksButton" method="_on_Twoclicks_button_pressed"]
+[connection signal="pressed" from="UpgradeScrollBar/4ClicksButton" to="UpgradeScrollBar/4ClicksButton" method="_on_Fourclicks_button_pressed"]
+[connection signal="pressed" from="backButton" to="backButton" method="_on_backbutton_pressed"]
+[connection signal="pressed" from="clickMeButton" to="." method="_on_click_me_button_pressed"]

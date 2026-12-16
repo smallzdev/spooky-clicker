@@ -1,0 +1,58 @@
+[gd_resource type="Theme" format=3 uid="uid://nsx1dc77opkw"]
+
+[ext_resource type="FontFile" uid="uid://d0j364bh3bksy" path="res://assets/font/Petit_Formal_Script/PetitFormalScript-Regular.ttf" id="1_gxe81"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wi4c7"]
+bg_color = Color(0.50980395, 0.50980395, 0.50980395, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+border_color = Color(0.011764706, 0, 0.003921569, 1)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2l77h"]
+bg_color = Color(0.0885599, 0.0885599, 0.0885599, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+border_color = Color(0.6851457, 0.68514585, 0.6851454, 1)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ygxny"]
+bg_color = Color(0.011764706, 0, 0.003921569, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+border_color = Color(0.50980395, 0.50980395, 0.50980395, 1)
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_70vka"]
+bg_color = Color(0.12955844, 0.12955847, 0.12955844, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 8
+corner_radius_top_left = 21
+corner_radius_top_right = 21
+corner_radius_bottom_right = 21
+corner_radius_bottom_left = 21
+
+[resource]
+Button/font_sizes/font_size = 46
+Button/fonts/font = ExtResource("1_gxe81")
+Button/styles/disabled = SubResource("StyleBoxFlat_wi4c7")
+Button/styles/hover = SubResource("StyleBoxFlat_2l77h")
+Button/styles/normal = SubResource("StyleBoxFlat_ygxny")
+Button/styles/pressed = SubResource("StyleBoxFlat_70vka")
